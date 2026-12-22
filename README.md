@@ -255,7 +255,7 @@ project:
 
 `SPTech`
 
-<img src="https://img.shields.io/badge/STATUS-EM%20ANDAMENTO-C678DD?style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-CONCLUÍDO-98C379?style=flat-square"/>
 
 **Conclusão:** Dez/2026
 
@@ -263,7 +263,7 @@ project:
 
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/STATUS-CONCLUÍDO-98C379?style=flat-square"/>
+<img src="https://img.shields.io/badge/02-SECURITY-61AFEF?style=flat-square"/>
 
 ### Cibersegurança
 
