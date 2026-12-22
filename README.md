@@ -1,327 +1,286 @@
 
-<!--
-  ISABELLA VIANA — GITHUB PROFILE
-  Visual: VS Code / Dark / Violet / Blue
--->
-
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=C678DD&center=true&vCenter=true&width=750&lines=Hello%2C+I'm+Isabella+Viana;Full+Stack+Developer+Jr.;Front-end+%7C+React+%7C+JavaScript;Building+digital+experiences.)
-
 <div align="center">
 
-**FULL STACK DEVELOPER JR.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=C678DD&center=true&vCenter=true&width=700&lines=Isabella+Viana;Full+Stack+Developer+Jr.;Front-end+%7C+React+%7C+JavaScript" />
 
-`Front-end Development` · `UI/UX` · `Software Engineering`
+**Desenvolvimento · Interfaces · Automação · Tecnologia**
 
-[GitHub](https://github.com/isabella-viana) · [LinkedIn](https://www.linkedin.com/in/isabella-viana-251711246/) · [Email](mailto:isa.s.viana2014@gmail.com)
+<a href="https://github.com/isabella-viana">GitHub</a> ·
+<a href="https://www.linkedin.com/in/isabella-viana-251711246/">LinkedIn</a> ·
+<a href="mailto:isa.s.viana2014@gmail.com">Contato</a>
 
 </div>
 
 ---
 
-## `01 — profile.ts`
+## `01. Sobre mim`
 
-```typescript
+```javascript
 const isabella = {
-  name: "Isabella Viana",
   role: "Full Stack Developer Jr.",
-  location: "São Paulo, Brazil",
-
-  focus: [
-    "Front-end Development",
-    "Full Stack Applications",
-    "UI/UX Design",
-    "Automation"
-  ],
-
-  currentlyLearning: [
-    "Software Engineering",
-    "Cybersecurity",
-    "Cloud & DevOps"
-  ],
-
-  mindset: "Turning ideas into digital experiences."
+  location: "São Paulo, Brasil",
+  focus: ["Front-end", "UI/UX", "Full Stack"],
+  languages: ["JavaScript", "Java", "Python"],
+  currentlyLearning: ["Cybersecurity", "Cloud"],
+  passion: "Creating digital experiences."
 };
-
-export default isabella;
-```
-
-## `02 — technologies.json`
-
-**FRONT-END**
-
-![React](https://skillicons.dev/icons?i=react&theme=dark)
-![JavaScript](https://skillicons.dev/icons?i=js&theme=dark)
-![HTML](https://skillicons.dev/icons?i=html&theme=dark)
-![CSS](https://skillicons.dev/icons?i=css&theme=dark)
-![Tailwind](https://skillicons.dev/icons?i=tailwind&theme=dark)
-![Sass](https://skillicons.dev/icons?i=sass&theme=dark)
-
-**BACK-END**
-
-![Java](https://skillicons.dev/icons?i=java&theme=dark)
-![Spring](https://skillicons.dev/icons?i=spring&theme=dark)
-![Python](https://skillicons.dev/icons?i=python&theme=dark)
-
-**DATABASE**
-
-![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)
-
-**CLOUD & DEVOPS**
-
-![AWS](https://skillicons.dev/icons?i=aws&theme=dark)
-![Docker](https://skillicons.dev/icons?i=docker&theme=dark)
-![Linux](https://skillicons.dev/icons?i=linux&theme=dark)
-![NGINX](https://skillicons.dev/icons?i=nginx&theme=dark)
-![Git](https://skillicons.dev/icons?i=git&theme=dark)
-![GitHub](https://skillicons.dev/icons?i=github&theme=dark)
-
----
-
-## `03 — projects/`
-
-Projetos de desenvolvimento, automação e soluções tecnológicas.
-
-### `01. Governance Dashboard`
-
-```yaml
-type: Internal Development
-category: Data & Automation
-
-features:
-  - Importação de bases CSV e Excel
-  - Consolidação de indicadores
-  - Análise de SLA e volumetria
-  - Identificação de inconsistências
-  - Filtros e exportação de dados
-
-stack:
-  - HTML
-  - CSS
-  - JavaScript
-  - SheetJS
-```
-
-### `02. Operational Dashboard`
-
-```yaml
-type: Dashboard Development
-category: Process Automation
-
-features:
-  - Acompanhamento diário e mensal
-  - Visualização de indicadores
-  - Painéis de operação
-  - Tabelas editáveis
-  - Relatórios e exportações
-
-stack:
-  - HTML
-  - CSS
-  - JavaScript
-```
-
-### `03. Backlog Processor`
-
-```yaml
-type: Automation Tool
-category: Data Processing
-
-features:
-  - Cruzamento de múltiplas bases
-  - Classificação por regras e condições
-  - Identificação de registros vencidos
-  - Filtros combinados
-  - Geração de textos de acompanhamento
-  - Exportação para Excel
-
-stack:
-  - JavaScript
-  - SheetJS
-  - HTML
-  - CSS
-```
-
-### `04. InventBoard`
-
-```yaml
-type: Web Application
-category: Digital Onboarding
-
-features:
-  - Formulários digitais
-  - Organização de informações
-  - Fluxo de preenchimento
-  - Estrutura de validação
-  - Experiência responsiva
-
-stack:
-  - HTML
-  - CSS
-  - JavaScript
-```
-
-### `05. Pilates Management System`
-
-```yaml
-type: Full Stack Application
-category: Academic Project
-
-features:
-  - API REST
-  - Autenticação JWT
-  - Regras de negócio
-  - Persistência relacional
-  - Integração Front-end e Back-end
-
-stack:
-  - React
-  - Java
-  - Spring Boot
-  - MySQL
-  - JPA / Hibernate
-
-repository: One-Pilates
-```
-
-[Repositório Pilates](https://github.com/One-Pilates)
-
-### `06. AWS Infrastructure`
-
-```yaml
-type: Infrastructure Project
-category: Cloud & DevOps
-
-features:
-  - VPC e segmentação de rede
-  - Sub-redes públicas e privadas
-  - Instâncias EC2
-  - Containers Docker
-  - Configuração NGINX
-
-stack:
-  - AWS
-  - Linux
-  - Docker
-  - NGINX
-```
-
-### `07. Front-end Application`
-
-```yaml
-type: Web Development
-category: Front-end & Deployment
-
-features:
-  - Interfaces web
-  - Requisições assíncronas
-  - Manipulação de dados
-  - Deploy em ambiente Linux
-  - Containers Docker
-
-stack:
-  - HTML
-  - CSS
-  - JavaScript
-  - AWS EC2
-  - Docker
-
-repository: Grupo-09
-```
-
-[Repositório Front-end](https://github.com/isabella-viana/Grupo-09)
-
----
-
-## `04 — experience.ts`
-
-```typescript
-const experience = [
-  {
-    company: "InventCloud",
-    position: "Analista de Suporte N1",
-    period: "Jan 2026 — Present",
-    activities: [
-      "Automação de indicadores e processos",
-      "Desenvolvimento de dashboards",
-      "Análise e processamento de dados",
-      "Estruturação de soluções internas",
-      "Participação em projetos de desenvolvimento"
-    ]
-  },
-  {
-    company: "InventCloud",
-    position: "Estagiária de Tecnologia",
-    period: "Apr 2025 — Jan 2026",
-    activities: [
-      "Desenvolvimento com React e JavaScript",
-      "Integração de APIs REST",
-      "Aplicações Java e Spring Boot",
-      "Operações CRUD e MySQL",
-      "Automações e versionamento Git"
-    ]
-  }
-];
-
-export default experience;
-```
-
-## `05 — education.json`
-
-```json
-{
-  "education": [
-    {
-      "course": "Análise e Desenvolvimento de Sistemas",
-      "institution": "SPTech",
-      "completion": "December 2026"
-    },
-    {
-      "course": "Cibersegurança",
-      "institution": "Universidade Cruzeiro do Sul",
-      "completion": "July 2027"
-    },
-    {
-      "course": "Técnico em Informática",
-      "completion": "2023"
-    }
-  ]
-}
 ```
 
 ---
 
-## `06 — github/analytics`
+## `02. Tech stack`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=isabella-viana&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=C678DD&text_color=ABB2BF&icon_color=61AFEF&include_all_commits=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=isabella-viana&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=C678DD&text_color=ABB2BF)
+### FRONT-END
 
-### Contribution graph
+<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,sass&theme=dark" />
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=isabella-viana&bg_color=0D0D0D&color=ABB2BF&line=61AFEF&point=C678DD&area=true&area_color=C678DD&hide_border=true)
+### BACK-END
 
----
+<img src="https://skillicons.dev/icons?i=java,spring,python&theme=dark" />
 
-## `07 — contact.ts`
+### DATABASE
 
-```typescript
-const contact = {
-  github: "github.com/isabella-viana",
-  linkedin: "linkedin.com/in/isabella-viana-251711246",
-  email: "isa.s.viana2014@gmail.com"
-};
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
-export default contact;
-```
+### CLOUD & DEVOPS
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=C678DD)](https://github.com/isabella-viana)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=61AFEF)](https://www.linkedin.com/in/isabella-viana-251711246/)
-[![Email](https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=C678DD)](mailto:isa.s.viana2014@gmail.com)
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,github&theme=dark" />
+
+</div>
 
 ---
 
-```typescript
-console.log("Thanks for visiting my GitHub!");
+## `03. Projetos em destaque`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Dashboard de Governança
+
+<img src="https://img.shields.io/badge/DATA%20%26%20AUTOMATION-C678DD?style=flat-square" />
+
+Painel de indicadores e análise de dados.
+
+- Importação CSV e Excel
+- Consolidação de indicadores
+- Regras de elegibilidade
+- Identificação de inconsistências
+- Filtros e exportação
+
+`HTML` `CSS` `JavaScript` `SheetJS`
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Dashboard Operacional
+
+<img src="https://img.shields.io/badge/DASHBOARD-61AFEF?style=flat-square" />
+
+Plataforma de acompanhamento operacional.
+
+- Indicadores diários e mensais
+- Painéis de acompanhamento
+- Tabelas editáveis
+- Relatórios e exportações
+- Visualização de dados
+
+`HTML` `CSS` `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Backlog Processor
+
+<img src="https://img.shields.io/badge/PROCESS%20AUTOMATION-98C379?style=flat-square" />
+
+Ferramenta para processamento e cruzamento de bases.
+
+- Classificação por regras
+- Análise de SLA
+- Identificação de vencimentos
+- Filtros combinados
+- Geração de textos automáticos
+- Exportação Excel
+
+`JavaScript` `SheetJS` `CSV`
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ InventBoard
+
+<img src="https://img.shields.io/badge/WEB%20APPLICATION-E5C07B?style=flat-square" />
+
+Portal digital de onboarding.
+
+- Formulários digitais
+- Organização de informações
+- Fluxos de preenchimento
+- Validação de dados
+- Interface responsiva
+
+`HTML` `CSS` `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Pilates Management
+
+<img src="https://img.shields.io/badge/FULL%20STACK-C678DD?style=flat-square" />
+
+Sistema de gestão com arquitetura Full Stack.
+
+- API REST
+- Autenticação JWT
+- Regras de negócio
+- Persistência relacional
+- Integração Front-end e Back-end
+
+`React` `Java` `Spring Boot` `MySQL`
+
+[Ver repositório](https://github.com/One-Pilates)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ AWS Infrastructure
+
+<img src="https://img.shields.io/badge/CLOUD%20%26%20DEVOPS-61AFEF?style=flat-square" />
+
+Projeto de infraestrutura em nuvem.
+
+- VPC e sub-redes
+- Instâncias EC2
+- Segmentação de rede
+- Containers
+- Configuração NGINX
+
+`AWS` `Linux` `Docker` `NGINX`
+
+</td>
+</tr>
+</table>
+
+---
+
+## `04. Experiência`
+
+<table>
+<tr>
+<td width="18%" valign="top">
+
+**2026 — Atual**
+
+</td>
+<td valign="top">
+
+**Analista de Suporte N1**
+
+InventCloud
+
+Automação de indicadores, desenvolvimento de ferramentas internas, processamento de dados, governança e participação em projetos de desenvolvimento de plataformas.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**2025 — 2026**
+
+</td>
+<td valign="top">
+
+**Estagiária de Tecnologia**
+
+InventCloud
+
+Desenvolvimento web com React, JavaScript, Java e Spring Boot, integração de APIs REST e criação de automações.
+
+</td>
+</tr>
+</table>
+
+---
+
+## `05. Skills analytics`
+
+### Distribuição das tecnologias
+
+O gráfico representa a quantidade de tecnologias listadas por categoria, não um índice de proficiência.
+
+```mermaid
+%%{init: {"theme":"dark","themeVariables":{"pie1":"#C678DD","pie2":"#61AFEF","pie3":"#98C379","pie4":"#E5C07B","background":"#0D0D0F"}}}%%
+pie showData
+    title Tecnologias por categoria
+    "Front-end" : 6
+    "Back-end" : 3
+    "Database" : 1
+    "Cloud & DevOps" : 6
 ```
 
-**Isabella Viana** · Full Stack Developer Jr. · 2026
+### GitHub statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=isabella-viana&show_icons=true&hide_border=true&bg_color=17171D&title_color=C678DD&text_color=ABB2BF&icon_color=61AFEF&include_all_commits=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isabella-viana&layout=compact&hide_border=true&bg_color=17171D&title_color=C678DD&text_color=ABB2BF" />
+
+</div>
+
+### Contribution activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=isabella-viana&bg_color=17171D&color=ABB2BF&line=C678DD&point=61AFEF&area=true&area_color=C678DD&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+
+---
+
+## `06. Formação`
+
+<table>
+<tr>
+<td width="50%">
+
+**Análise e Desenvolvimento de Sistemas**
+
+SPTech
+
+<sub>Conclusão: Dezembro/2026</sub>
+
+</td>
+<td width="50%">
+
+**Cibersegurança**
+
+Universidade Cruzeiro do Sul
+
+<sub>Conclusão: Julho/2027</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### Let's build something great.
+
+**Isabella Viana**
+
+Full Stack Developer Jr. · Front-end Enthusiast
+
+<a href="https://github.com/isabella-viana">
+<img src="https://img.shields.io/badge/GitHub-17171D?style=for-the-badge&logo=github&logoColor=C678DD" />
+</a>
+<a href="https://www.linkedin.com/in/isabella-viana-251711246/">
+<img src="https://img.shields.io/badge/LinkedIn-17171D?style=for-the-badge&logo=linkedin&logoColor=61AFEF" />
+</a>
+
+</div>
