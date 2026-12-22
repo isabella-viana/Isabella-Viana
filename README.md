@@ -1,191 +1,327 @@
 
-<!-- ==================================================
-     ISABELLA VIANA | GITHUB PROFILE
-     Dark / Violet / Blue
-=================================================== -->
+<!--
+  ISABELLA VIANA — GITHUB PROFILE
+  Visual: VS Code / Dark / Violet / Blue
+-->
 
-# Isabella Viana
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=C678DD&center=true&vCenter=true&width=750&lines=Hello%2C+I'm+Isabella+Viana;Full+Stack+Developer+Jr.;Front-end+%7C+React+%7C+JavaScript;Building+digital+experiences.)
 
-### Desenvolvedora Full Stack Jr. | Front-end & Full Stack
+<div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=C678DD&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React+%7C+JavaScript+%7C+Java;Building+interfaces+and+solutions)
+**FULL STACK DEVELOPER JR.**
 
-Desenvolvedora com experiência em aplicações web, automação de processos e integração de sistemas. Apaixonada por desenvolvimento Front-end, interfaces bem construídas e soluções que unem tecnologia, funcionalidade e experiência do usuário.
+`Front-end Development` · `UI/UX` · `Software Engineering`
 
-[![GitHub](https://img.shields.io/badge/GitHub-isabella--viana-0D0D0D?style=for-the-badge&logo=github&logoColor=C678DD)](https://github.com/isabella-viana)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=61AFEF)](https://www.linkedin.com/in/isabella-viana-251711246/)
+[GitHub](https://github.com/isabella-viana) · [LinkedIn](https://www.linkedin.com/in/isabella-viana-251711246/) · [Email](mailto:isa.s.viana2014@gmail.com)
 
----
-
-## `01. About me`
-
-Sou profissional de tecnologia com experiência em desenvolvimento web, governança de serviços e automação de processos.
-
-Minha experiência envolve desenvolvimento de aplicações com React, JavaScript, Java e Spring Boot, integração entre Front-end e Back-end por APIs REST, operações CRUD e bancos de dados relacionais.
-
-Também desenvolvo soluções para automatização de rotinas, consolidação de indicadores, processamento de dados e melhoria de processos operacionais.
-
-Atualmente, curso Análise e Desenvolvimento de Sistemas e Cibersegurança, buscando aprofundar meus conhecimentos em desenvolvimento de software, arquitetura de aplicações e infraestrutura Cloud.
-
-**Interesses profissionais:**
-- Front-end Development
-- Full Stack Development
-- UI/UX e interfaces digitais
-- Software Engineering
-- Cloud & DevOps
-- Automação de processos
+</div>
 
 ---
 
-## `02. Tech stack`
+## `01 — profile.ts`
 
-### Front-end
+```typescript
+const isabella = {
+  name: "Isabella Viana",
+  role: "Full Stack Developer Jr.",
+  location: "São Paulo, Brazil",
 
-![React](https://img.shields.io/badge/React-0D0D0D?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D0D0D?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-0D0D0D?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D0D0D?style=for-the-badge&logo=css3&logoColor=1572B6)
-![Tailwind](https://img.shields.io/badge/Tailwind-0D0D0D?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Sass](https://img.shields.io/badge/SCSS-0D0D0D?style=for-the-badge&logo=sass&logoColor=CC6699)
+  focus: [
+    "Front-end Development",
+    "Full Stack Applications",
+    "UI/UX Design",
+    "Automation"
+  ],
 
-### Back-end
+  currentlyLearning: [
+    "Software Engineering",
+    "Cybersecurity",
+    "Cloud & DevOps"
+  ],
 
-![Java](https://img.shields.io/badge/Java-0D0D0D?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D0D0D?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![Python](https://img.shields.io/badge/Python-0D0D0D?style=for-the-badge&logo=python&logoColor=3776AB)
+  mindset: "Turning ideas into digital experiences."
+};
 
-### Database
+export default isabella;
+```
 
-![MySQL](https://img.shields.io/badge/MySQL-0D0D0D?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![SQL](https://img.shields.io/badge/SQL-0D0D0D?style=for-the-badge&logo=databricks&logoColor=61AFEF)
+## `02 — technologies.json`
 
-### Cloud & DevOps
+**FRONT-END**
 
-![AWS](https://img.shields.io/badge/AWS-0D0D0D?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
-![Docker](https://img.shields.io/badge/Docker-0D0D0D?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Linux](https://img.shields.io/badge/Linux-0D0D0D?style=for-the-badge&logo=linux&logoColor=FCC624)
-![NGINX](https://img.shields.io/badge/NGINX-0D0D0D?style=for-the-badge&logo=nginx&logoColor=009639)
-![Git](https://img.shields.io/badge/Git-0D0D0D?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=C678DD)
+![React](https://skillicons.dev/icons?i=react&theme=dark)
+![JavaScript](https://skillicons.dev/icons?i=js&theme=dark)
+![HTML](https://skillicons.dev/icons?i=html&theme=dark)
+![CSS](https://skillicons.dev/icons?i=css&theme=dark)
+![Tailwind](https://skillicons.dev/icons?i=tailwind&theme=dark)
+![Sass](https://skillicons.dev/icons?i=sass&theme=dark)
 
----
+**BACK-END**
 
-## `03. Professional experience`
+![Java](https://skillicons.dev/icons?i=java&theme=dark)
+![Spring](https://skillicons.dev/icons?i=spring&theme=dark)
+![Python](https://skillicons.dev/icons?i=python&theme=dark)
 
-### Analista de Suporte N1 | InventCloud
-**Janeiro/2026 – Atual**
+**DATABASE**
 
-Atuação em governança de serviços, automação de processos e desenvolvimento de soluções internas.
+![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)
 
-- Desenvolvimento e manutenção de automações para consolidação e divulgação de indicadores de SLA e gestão de problemas.
-- Automatização da geração de relatórios e acompanhamento de indicadores operacionais.
-- Desenvolvimento de ferramentas para processamento, cruzamento e análise de bases de dados.
-- Estruturação de fluxos automatizados para acompanhamento e cobrança de registros de problemas.
-- Desenvolvimento de portal digital de onboarding.
-- Participação na definição de design, estrutura visual e desenvolvimento Front-end de uma plataforma de gestão de chamados.
-- Atuação na melhoria contínua de processos e integração entre equipes técnicas e clientes.
+**CLOUD & DEVOPS**
 
-### Estagiária de Tecnologia | InventCloud
-**Abril/2025 – Janeiro/2026**
-
-Atuação em desenvolvimento de aplicações web e automações.
-
-- Desenvolvimento de funcionalidades utilizando React e JavaScript.
-- Integração entre Front-end e Back-end por APIs REST.
-- Implementação de operações CRUD, validações e tratamento de erros.
-- Desenvolvimento de aplicações utilizando Java e Spring Boot.
-- Manipulação de dados e integração com MySQL.
-- Desenvolvimento de três automações internas.
-- Versionamento de código com Git e participação em metodologias Scrum.
+![AWS](https://skillicons.dev/icons?i=aws&theme=dark)
+![Docker](https://skillicons.dev/icons?i=docker&theme=dark)
+![Linux](https://skillicons.dev/icons?i=linux&theme=dark)
+![NGINX](https://skillicons.dev/icons?i=nginx&theme=dark)
+![Git](https://skillicons.dev/icons?i=git&theme=dark)
+![GitHub](https://skillicons.dev/icons?i=github&theme=dark)
 
 ---
 
-## `04. Featured projects`
+## `03 — projects/`
 
-### 01 — Pilates Management System
+Projetos de desenvolvimento, automação e soluções tecnológicas.
 
-**Full Stack Development**
+### `01. Governance Dashboard`
 
-Aplicação Full Stack com autenticação JWT, regras de negócio, API REST e persistência de dados relacionais.
+```yaml
+type: Internal Development
+category: Data & Automation
 
-**Stack:** Java · Spring Boot · React · MySQL · JPA · Hibernate
+features:
+  - Importação de bases CSV e Excel
+  - Consolidação de indicadores
+  - Análise de SLA e volumetria
+  - Identificação de inconsistências
+  - Filtros e exportação de dados
 
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-0D0D0D?style=for-the-badge&logo=github&logoColor=C678DD)](https://github.com/One-Pilates)
+stack:
+  - HTML
+  - CSS
+  - JavaScript
+  - SheetJS
+```
+
+### `02. Operational Dashboard`
+
+```yaml
+type: Dashboard Development
+category: Process Automation
+
+features:
+  - Acompanhamento diário e mensal
+  - Visualização de indicadores
+  - Painéis de operação
+  - Tabelas editáveis
+  - Relatórios e exportações
+
+stack:
+  - HTML
+  - CSS
+  - JavaScript
+```
+
+### `03. Backlog Processor`
+
+```yaml
+type: Automation Tool
+category: Data Processing
+
+features:
+  - Cruzamento de múltiplas bases
+  - Classificação por regras e condições
+  - Identificação de registros vencidos
+  - Filtros combinados
+  - Geração de textos de acompanhamento
+  - Exportação para Excel
+
+stack:
+  - JavaScript
+  - SheetJS
+  - HTML
+  - CSS
+```
+
+### `04. InventBoard`
+
+```yaml
+type: Web Application
+category: Digital Onboarding
+
+features:
+  - Formulários digitais
+  - Organização de informações
+  - Fluxo de preenchimento
+  - Estrutura de validação
+  - Experiência responsiva
+
+stack:
+  - HTML
+  - CSS
+  - JavaScript
+```
+
+### `05. Pilates Management System`
+
+```yaml
+type: Full Stack Application
+category: Academic Project
+
+features:
+  - API REST
+  - Autenticação JWT
+  - Regras de negócio
+  - Persistência relacional
+  - Integração Front-end e Back-end
+
+stack:
+  - React
+  - Java
+  - Spring Boot
+  - MySQL
+  - JPA / Hibernate
+
+repository: One-Pilates
+```
+
+[Repositório Pilates](https://github.com/One-Pilates)
+
+### `06. AWS Infrastructure`
+
+```yaml
+type: Infrastructure Project
+category: Cloud & DevOps
+
+features:
+  - VPC e segmentação de rede
+  - Sub-redes públicas e privadas
+  - Instâncias EC2
+  - Containers Docker
+  - Configuração NGINX
+
+stack:
+  - AWS
+  - Linux
+  - Docker
+  - NGINX
+```
+
+### `07. Front-end Application`
+
+```yaml
+type: Web Development
+category: Front-end & Deployment
+
+features:
+  - Interfaces web
+  - Requisições assíncronas
+  - Manipulação de dados
+  - Deploy em ambiente Linux
+  - Containers Docker
+
+stack:
+  - HTML
+  - CSS
+  - JavaScript
+  - AWS EC2
+  - Docker
+
+repository: Grupo-09
+```
+
+[Repositório Front-end](https://github.com/isabella-viana/Grupo-09)
 
 ---
 
-### 02 — AWS Infrastructure
+## `04 — experience.ts`
 
-**Cloud Infrastructure & DevOps**
+```typescript
+const experience = [
+  {
+    company: "InventCloud",
+    position: "Analista de Suporte N1",
+    period: "Jan 2026 — Present",
+    activities: [
+      "Automação de indicadores e processos",
+      "Desenvolvimento de dashboards",
+      "Análise e processamento de dados",
+      "Estruturação de soluções internas",
+      "Participação em projetos de desenvolvimento"
+    ]
+  },
+  {
+    company: "InventCloud",
+    position: "Estagiária de Tecnologia",
+    period: "Apr 2025 — Jan 2026",
+    activities: [
+      "Desenvolvimento com React e JavaScript",
+      "Integração de APIs REST",
+      "Aplicações Java e Spring Boot",
+      "Operações CRUD e MySQL",
+      "Automações e versionamento Git"
+    ]
+  }
+];
 
-Implementação de ambiente em nuvem com segmentação de rede, instâncias EC2, sub-redes públicas e privadas, containers e configuração de servidor web.
+export default experience;
+```
 
-**Stack:** AWS · EC2 · VPC · Linux · Docker · NGINX
+## `05 — education.json`
+
+```json
+{
+  "education": [
+    {
+      "course": "Análise e Desenvolvimento de Sistemas",
+      "institution": "SPTech",
+      "completion": "December 2026"
+    },
+    {
+      "course": "Cibersegurança",
+      "institution": "Universidade Cruzeiro do Sul",
+      "completion": "July 2027"
+    },
+    {
+      "course": "Técnico em Informática",
+      "completion": "2023"
+    }
+  ]
+}
+```
 
 ---
 
-### 03 — Front-end Application
-
-**Web Development & Deployment**
-
-Desenvolvimento de aplicação Front-end com funcionalidades interativas, requisições assíncronas e manipulação de dados. Publicação em ambiente Linux utilizando containers Docker e AWS EC2.
-
-**Stack:** HTML5 · CSS3 · JavaScript · Docker · AWS
-
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-0D0D0D?style=for-the-badge&logo=github&logoColor=C678DD)](https://github.com/isabella-viana/Grupo-09)
-
----
-
-## `05. Automation & solutions`
-
-Além dos projetos de desenvolvimento, trabalho com soluções voltadas à automatização de processos e organização de informações.
-
-| Solução | Descrição |
-|---|---|
-| Indicadores de governança | Consolidação e divulgação automatizada de indicadores. |
-| Processamento de backlog | Importação, cruzamento e análise de bases operacionais. |
-| Gestão de problemas | Automatização de fluxos de acompanhamento e cobrança. |
-| Portal de onboarding | Estruturação de formulários e processos digitais. |
-| Plataforma de chamados | Participação no design e estruturação do Front-end. |
-
----
-
-## `06. GitHub statistics`
+## `06 — github/analytics`
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=isabella-viana&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=C678DD&text_color=ABB2BF&icon_color=61AFEF&include_all_commits=true)
 
-### Most used languages
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=isabella-viana&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=C678DD&text_color=ABB2BF)
 
-### Contribution activity
+### Contribution graph
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=isabella-viana&bg_color=0D0D0D&color=ABB2BF&line=61AFEF&point=C678DD&area=true&area_color=C678DD&hide_border=true)
 
 ---
 
-## `07. Education`
+## `07 — contact.ts`
 
-| Formação | Instituição | Conclusão |
-|---|---|---|
-| Análise e Desenvolvimento de Sistemas | SPTech | Dezembro/2026 |
-| Cibersegurança | Universidade Cruzeiro do Sul | Julho/2027 |
-| Técnico em Informática | Ensino Médio Técnico | 2023 |
+```typescript
+const contact = {
+  github: "github.com/isabella-viana",
+  linkedin: "linkedin.com/in/isabella-viana-251711246",
+  email: "isa.s.viana2014@gmail.com"
+};
+
+export default contact;
+```
+
+[![GitHub](https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=C678DD)](https://github.com/isabella-viana)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=61AFEF)](https://www.linkedin.com/in/isabella-viana-251711246/)
+[![Email](https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=C678DD)](mailto:isa.s.viana2014@gmail.com)
 
 ---
 
-## `08. Let's connect`
+```typescript
+console.log("Thanks for visiting my GitHub!");
+```
 
-Estou aberta a oportunidades na área de desenvolvimento de software, especialmente Front-end e Full Stack.
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=61AFEF)](https://www.linkedin.com/in/isabella-viana-251711246/)
-[![GitHub](https://img.shields.io/badge/GITHUB-0D0D0D?style=for-the-badge&logo=github&logoColor=C678DD)](https://github.com/isabella-viana)
-
----
-
-<p align="center">
-
-**Isabella Viana**  
-Full Stack Developer Jr. · 2026
-
-</p>
+**Isabella Viana** · Full Stack Developer Jr. · 2026
