@@ -1,11 +1,11 @@
 
-<!-- ========================================= -->
-<!-- ISABELLA VIANA | GITHUB PROFILE README    -->
-<!-- ========================================= -->
+<!-- ================================================= -->
+<!-- ISABELLA VIANA | GITHUB PROFILE                   -->
+<!-- ================================================= -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=1000&color=C678DD&center=true&vCenter=true&width=650&lines=const+developer+%3D+IsabellaViana%3B;Building+digital+experiences...;Front-end+%26+Full+Stack+Development" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=1000&color=C678DD&center=true&vCenter=true&width=600&lines=const+developer+%3D+IsabellaViana%3B;Front-end+%26+Full+Stack+Development;Building+digital+experiences..." />
 
 <br/>
 
@@ -13,8 +13,8 @@
 
 ### <code>Desenvolvedora Full Stack Jr.</code>
 
-Transformo ideias em <span style="color:#61AFEF">interfaces funcionais</span>,
-experiências digitais e soluções que conectam tecnologia e criatividade.
+Transformo ideias em interfaces funcionais, experiências digitais
+e soluções que conectam tecnologia e criatividade.
 
 <br/>
 
@@ -30,62 +30,33 @@ experiências digitais e soluções que conectam tecnologia e criatividade.
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-FRONT--END-C678DD?style=flat-square"/>
-<img src="https://img.shields.io/badge/ROLE-FULL%20STACK-61AFEF?style=flat-square"/>
-<img src="https://img.shields.io/badge/STATUS-LEARNING-98C379?style=flat-square"/>
+<img src="https://img.shields.io/badge/FRONT--END-FOCUSED-C678DD?style=flat-square"/>
+<img src="https://img.shields.io/badge/FULL%20STACK-DEVELOPER-61AFEF?style=flat-square"/>
+<img src="https://img.shields.io/badge/ALWAYS-LEARNING-98C379?style=flat-square"/>
 
 </div>
 
 ---
 
-## <span style="color:#E87986">`01 — sobre-mim.js`</span>
+## <span style="color:#E87986">`01 — sobre.js`</span>
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/ISABELLA.DEV-17171D?style=for-the-badge&logo=visualstudiocode&logoColor=61AFEF"/>
-
+<img src="https://img.shields.io/badge/ISABELLA.DEV-17171D?style=flat-square&logo=visualstudiocode&logoColor=61AFEF"/>
 </div>
 
 ```javascript
 const isabella = {
-  name: "Isabella Viana",
-  role: "Full Stack Developer Jr.",
-
-  focus: [
-    "Front-end Development",
-    "UI Design",
-    "User Experience",
-    "Full Stack"
-  ],
-
-  technologies: {
-    frontend: ["React", "JavaScript", "TypeScript"],
-    backend: ["Java", "Spring Boot", "Python"],
-    database: ["MySQL", "PostgreSQL"],
-    cloud: ["AWS", "Docker", "Linux"]
-  },
-
-  experience: [
-    "Web Development",
-    "Process Automation",
-    "Dashboards & Analytics",
-    "API Integration",
-    "Service Governance"
-  ],
-
-  currentlyLearning: [
-    "Cybersecurity",
-    "DevOps",
-    "Software Architecture"
-  ],
-
-  passion: "Creating interfaces that make a difference"
+  nome: "Isabella Viana",
+  foco: "Front-end & Design",
+  stack: ["React", "JavaScript", "Java"],
+  objetivo: "Criar experiências digitais"
 };
 ```
 
-Sou apaixonada por **Front-end e Design**. Gosto de transformar requisitos em interfaces intuitivas, responsivas e bem estruturadas, valorizando cada detalhe da experiência do usuário.
+**Gosto de transformar ideias em interfaces.**
 
-Tenho experiência prática com desenvolvimento de aplicações, integração entre sistemas, APIs REST, automações e processamento de dados. Também atuo na construção de soluções internas e dashboards que conectam tecnologia às necessidades do negócio.
+Desenvolvo aplicações web, dashboards e soluções que unem
+**design, tecnologia e experiência do usuário.**
 
 ---
 
@@ -95,39 +66,37 @@ Tenho experiência prática com desenvolvimento de aplicações, integração en
 
 ### My development stack
 
-Conhecimentos técnicos e ferramentas que utilizo no desenvolvimento.
+<sub>Ferramentas e tecnologias do meu ambiente de desenvolvimento.</sub>
 
-<br/>
+<br/><br/>
 
-**<span style="color:#C678DD">FRONT-END</span>**
+**<span style="color:#C678DD">01 · FRONT-END</span>**
 
 <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,sass&theme=dark&perline=7"/>
 
 <br/>
 
-**<span style="color:#61AFEF">BACK-END</span>**
+**<span style="color:#61AFEF">02 · BACK-END</span>**
 
 <img src="https://skillicons.dev/icons?i=java,spring,python,nodejs&theme=dark&perline=7"/>
 
 <br/>
 
-**<span style="color:#E5C07B">DATABASE</span>**
+**<span style="color:#E5C07B">03 · DATABASE</span>**
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark&perline=7"/>
 
 <br/>
 
-**<span style="color:#98C379">CLOUD & DEVOPS</span>**
+**<span style="color:#98C379">04 · CLOUD & DEVOPS</span>**
 
 <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,github&theme=dark&perline=7"/>
 
 <br/>
 
-**<span style="color:#E87986">TOOLS & WORKFLOW</span>**
+**<span style="color:#E87986">05 · TOOLS</span>**
 
 <img src="https://skillicons.dev/icons?i=vscode,postman,figma&theme=dark&perline=7"/>
-
-<br/>
 
 </div>
 
@@ -137,8 +106,8 @@ Conhecimentos técnicos e ferramentas que utilizo no desenvolvimento.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SELECTED%20WORK-0D0D0F?style=for-the-badge&labelColor=0D0D0F&color=C678DD"/>
-<img src="https://img.shields.io/badge/2025%20%E2%80%94%202026-0D0D0F?style=for-the-badge&labelColor=0D0D0F&color=61AFEF"/>
+<img src="https://img.shields.io/badge/SELECTED%20WORK-0D0D0F?style=for-the-badge&color=C678DD"/>
+<img src="https://img.shields.io/badge/2025%20%E2%80%94%202026-0D0D0F?style=for-the-badge&color=61AFEF"/>
 
 </div>
 
@@ -160,7 +129,6 @@ const project = {
     "Data processing",
     "CSV / Excel import",
     "Interactive filters",
-    "Data validation",
     "Reports & exports"
   ]
 };
@@ -185,7 +153,6 @@ const project = {
     "Monthly indicators",
     "Editable tables",
     "SLA tracking",
-    "Reports",
     "Visual analytics"
   ]
 };
@@ -236,8 +203,7 @@ const project = {
     "Digital forms",
     "Data validation",
     "Responsive interface",
-    "Digital workflows",
-    "Client onboarding"
+    "Digital workflows"
   ]
 };
 ```
@@ -306,65 +272,60 @@ const project = {
 
 ---
 
-## <span style="color:#E87986">`04 — experience/`</span>
+## <span style="color:#E87986">`04 — formacao/`</span>
 
-### <span style="color:#61AFEF">Analista de Suporte N1</span>
-
-`InventCloud` · `Jan/2026 — Atual`
-
-**Governança, automação e desenvolvimento de soluções**
-
-Atuação em projetos de desenvolvimento de soluções internas, automação de processos operacionais e aprimoramento de plataformas corporativas.
-
-```javascript
-const currentExperience = {
-  dashboards: [
-    "SLA",
-    "Volumetria",
-    "Backlog",
-    "Indicadores operacionais"
-  ],
-
-  automation: [
-    "Bom Dia InventCloud",
-    "Relatórios e indicadores",
-    "Processamento de bases",
-    "Acompanhamento de PRBs"
-  ],
-
-  development: [
-    "InventBoard",
-    "Plataforma de gestão de chamados",
-    "Design e Front-end",
-    "Dashboards gerenciais"
-  ],
-
-  governance: [
-    "Gestão de serviços",
-    "Documentação técnica",
-    "Melhoria contínua",
-    "Relacionamento com clientes"
-  ]
-};
-```
-
-`HTML` `CSS` `JavaScript` `React` `Java` `Dashboards` `Automação`
+<sub><span style="color:#61AFEF">Sempre aprendendo</span></sub>
 
 <br/>
 
-### <span style="color:#61AFEF">Estagiária de Tecnologia</span>
+<table width="100%">
+<tr>
+<td>
 
-`InventCloud` · `Abr/2025 — Jan/2026`
+**Análise e Desenvolvimento de Sistemas**
 
-**Desenvolvimento Full Stack**
+<sub>SPTech</sub>
 
-- Desenvolvimento de aplicações web com React e JavaScript.
-- Integração entre front-end e back-end por APIs REST.
-- Implementação de operações CRUD, validações e tratamento de erros.
-- Desenvolvimento de automações internas.
-- Versionamento com Git e participação em cerimônias Scrum.
+</td>
+<td align="right">
+<sub><span style="color:#E5C07B">Conclusão: Dez/2026</span></sub>
+</td>
+</tr>
+<tr>
+<td>
 
-`React` `JavaScript` `Java` `Spring Boot` `Python` `Git`
+**Cibersegurança**
+
+<sub>Universidade Cruzeiro do Sul</sub>
+
+</td>
+<td align="right">
+<sub><span style="color:#E5C07B">Conclusão prevista: Jul/2027</span></sub>
+</td>
+</tr>
+<tr>
+<td>
+
+**Ensino Médio Técnico em Informática**
+
+</td>
+<td align="right">
+<sub><span style="color:#E5C07B">Jan/2021 — Dez/2023</span></sub>
+</td>
+</tr>
+<tr>
+<td>
+
+**Inglês**
+
+<sub>Nível básico</sub>
+
+</td>
+<td align="right">
+<sub><span style="color:#98C379">Em desenvolvimento</span></sub>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -393,68 +354,7 @@ const currentExperience = {
 
 ---
 
-## <span style="color:#E87986">`06 — formação/`</span>
-
-<table>
-<tr>
-<td>
-
-**Análise e Desenvolvimento de Sistemas**
-
-SPTech
-
-</td>
-<td align="right">
-
-`Dez/2026`
-
-</td>
-</tr>
-<tr>
-<td>
-
-**Cibersegurança**
-
-Universidade Cruzeiro do Sul
-
-</td>
-<td align="right">
-
-`Jul/2027`
-
-</td>
-</tr>
-<tr>
-<td>
-
-**Ensino Médio Técnico em Informática**
-
-</td>
-<td align="right">
-
-`2021 — 2023`
-
-</td>
-</tr>
-<tr>
-<td>
-
-**Inglês**
-
-Básico · Em desenvolvimento
-
-</td>
-<td align="right">
-
-`Learning`
-
-</td>
-</tr>
-</table>
-
----
-
-## <span style="color:#E87986">`07 — contato/`</span>
+## <span style="color:#E87986">`06 — contato/`</span>
 
 <div align="center">
 
@@ -462,7 +362,7 @@ Básico · Em desenvolvimento
 
 ### Vamos conversar?
 
-Desenvolvimento, tecnologia e boas ideias começam com uma conversa.
+<sub>Desenvolvimento, tecnologia e boas ideias começam com uma conversa.</sub>
 
 <br/>
 
