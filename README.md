@@ -263,7 +263,7 @@ project:
 
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/02-SECURITY-61AFEF?style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-CONCLUÍDO-98C379?style=flat-square"/>
 
 ### Cibersegurança
 
