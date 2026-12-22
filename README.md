@@ -331,6 +331,5 @@ project:
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20,24&height=100&section=footer"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E87986,100:C678DD&height=100&section=footer"/>
 </div>
