@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=900&color=98C379&center=true&vCenter=true&width=600&lines=const+developer+%3D+IsabellaViana%3B;Front-end+%26+Full+Stack+Development;Building+digital+experiences..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=900&color=C678DD&center=true&vCenter=true&width=600&lines=const+developer+%3D+IsabellaViana%3B;Front-end+%26+Full+Stack+Development;Building+digital+experiences..." />
 
 # <span style="color:#C678DD">Isabella</span> <span style="color:#61AFEF">Viana</span>
 
-### Desenvolvedora Full Stack Jr.
+### <span style="color:#E87986">Desenvolvedora Full Stack Jr.</span>
 
 Transformo ideias em interfaces funcionais, experiências digitais  
 e soluções que conectam tecnologia e criatividade.
@@ -80,16 +80,16 @@ Gosto de transformar ideias em interfaces bem construídas, com atenção à exp
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SELECTED%20WORK-17171D?style=for-the-badge&labelColor=17171D&color=C678DD"/>
-<img src="https://img.shields.io/badge/2025%20%E2%80%94%202026-17171D?style=for-the-badge&labelColor=17171D&color=61AFEF"/>
+<img src="https://img.shields.io/badge/SELECTED%20WORK-0D0D0F?style=for-the-badge&labelColor=0D0D0F&color=C678DD" />
+<img src="https://img.shields.io/badge/2025%20%E2%80%94%202026-0D0D0F?style=for-the-badge&labelColor=0D0D0F&color=61AFEF" />
 
 </div>
 
-<table>
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<img src="https://img.shields.io/badge/01-DASHBOARD-C678DD?style=flat-square"/>
+<img src="https://img.shields.io/badge/01-DASHBOARD-0D0D0F?style=flat-square&color=C678DD" />
 
 ### Dashboard de Governança
 
@@ -110,9 +110,10 @@ const project = {
 `HTML` `CSS` `JavaScript` `SheetJS`
 
 </td>
-<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/02-OPERATIONAL-61AFEF?style=flat-square"/>
+<td width="33%" valign="top">
+
+<img src="https://img.shields.io/badge/02-OPERATIONAL-0D0D0F?style=flat-square&color=61AFEF" />
 
 ### Dashboard Operacional
 
@@ -133,12 +134,10 @@ const project = {
 `HTML` `CSS` `JavaScript`
 
 </td>
-</tr>
 
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<img src="https://img.shields.io/badge/03-AUTOMATION-98C379?style=flat-square"/>
+<img src="https://img.shields.io/badge/03-AUTOMATION-0D0D0F?style=flat-square&color=98C379" />
 
 ### Processador de Backlog
 
@@ -159,11 +158,14 @@ const project = {
 `JavaScript` `SheetJS` `CSV`
 
 </td>
-<td width="50%" valign="top">
+</tr>
 
-<img src="https://img.shields.io/badge/04-WEB%20APPLICATION-E5C07B?style=flat-square"/>
+<tr>
+<td width="33%" valign="top">
 
-### Portal de Onboarding
+<img src="https://img.shields.io/badge/04-WEB%20APPLICATION-0D0D0F?style=flat-square&color=E5C07B" />
+
+### InventBoard
 
 `onboarding-platform.js`
 
@@ -182,12 +184,10 @@ const project = {
 `HTML` `CSS` `JavaScript`
 
 </td>
-</tr>
 
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<img src="https://img.shields.io/badge/05-FULL%20STACK-E87986?style=flat-square"/>
+<img src="https://img.shields.io/badge/05-FULL%20STACK-0D0D0F?style=flat-square&color=E87986" />
 
 ### Pilates Management
 
@@ -207,12 +207,13 @@ public class Project {
 
 `React` `Java` `Spring Boot` `MySQL`
 
-[↗ Repositório](https://github.com/One-Pilates)
+[↗ Repository](https://github.com/One-Pilates)
 
 </td>
-<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/06-CLOUD%20INFRASTRUCTURE-61AFEF?style=flat-square"/>
+<td width="33%" valign="top">
+
+<img src="https://img.shields.io/badge/06-CLOUD%20INFRASTRUCTURE-0D0D0F?style=flat-square&color=61AFEF" />
 
 ### AWS Infrastructure
 
@@ -259,6 +260,7 @@ project:
 **Conclusão:** Dez/2026
 
 </td>
+
 <td width="50%" valign="top">
 
 <img src="https://img.shields.io/badge/02-SECURITY-61AFEF?style=flat-square"/>
@@ -273,6 +275,7 @@ project:
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -287,6 +290,7 @@ project:
 **Período:** 2021 — 2023
 
 </td>
+
 <td width="50%" valign="top">
 
 <img src="https://img.shields.io/badge/04-LANGUAGE-E5C07B?style=flat-square"/>
