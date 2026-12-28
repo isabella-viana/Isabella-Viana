@@ -184,20 +184,10 @@ const project = {
     "Governance indicators & PDF export",
     "Responsive Light, Night & Dark themes"
   ],
-  stack: [
-    "React",
-    "TypeScript",
-    "Tailwind CSS",
-    "Vite",
-    "Node.js",
-    "Express",
-    "SQLite",
-    "jsPDF"
-  ]
+
 };
 ```
-
-`React` `TypeScript` `Tailwind CSS` `Node.js` `Express` `SQLite`
+`React` `TypeScript` `Tailwind CSS` `Vite` `Node.js` `Express` `SQLite` `jsPDF`
 
 [↗ Repository](https://github.com/isabella-viana/Onboard360)
 
