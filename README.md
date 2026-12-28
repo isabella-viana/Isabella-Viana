@@ -165,23 +165,41 @@ const project = {
 
 <img src="https://img.shields.io/badge/04-WEB%20APPLICATION-0D0D0F?style=flat-square&color=E5C07B" />
 
-### InventBoard
+### Onboard360
 
 `onboarding-platform.js`
 
 ```javascript
 const project = {
-  type: "Web Application",
+  name: "Onboard360",
+  tagline: "Gestão completa do onboarding",
+  type: "Full-Stack Web Application",
   features: [
-    "Digital forms",
-    "Data validation",
-    "Responsive interface",
-    "Digital workflows"
+    "Multi-step onboarding with auto-save",
+    "Tokenized links with expiration & revocation",
+    "Electronic terms & digital signatures",
+    "SHA-256 audit trail & version history",
+    "RBAC & TOTP MFA authentication",
+    "LGPD compliance & data backups",
+    "Governance indicators & PDF export",
+    "Responsive Light, Night & Dark themes"
+  ],
+  stack: [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Vite",
+    "Node.js",
+    "Express",
+    "SQLite",
+    "jsPDF"
   ]
 };
 ```
 
-`HTML` `CSS` `JavaScript`
+`React` `TypeScript` `Tailwind CSS` `Node.js` `Express` `SQLite`
+
+[↗ Repository](https://github.com/isabella-viana/Onboard360)
 
 </td>
 
